@@ -1,39 +1,41 @@
+# 🚀 Getting Started with Python for AI
+
+Welcome to the **Python for AI** learning series!  
+This project is designed to help you (and others) learn Python from the ground up — with a special focus on using it for **Artificial Intelligence** and **Django development**.
 
 ---
 
-## 📘 GitHub Wiki Pages
+## 📌 What You’ll Learn
 
-You can add the following pages in the GitHub Wiki:
+This repository will walk you through:
 
-1. **Home**
-   - Introduction
-   - How to navigate this repo
-   - Learning goals
-
-2. **Getting Started with Python**
-   - Environment setup (Anaconda, VS Code, Jupyter)
-   - Creating virtual environments
-
-3. **Data Types and Structures**
-   - Variables
-   - Lists, Tuples, Sets, Dictionaries (with examples)
-
-4. **Control Flow**
-   - If, else, elif
-   - Loops (for, while)
-
-5. **Functions**
-   - Creating and using functions
-   - Parameters, return values
-
-6. **AI-focused Python Libraries (Coming soon)**
-   - Intro to NumPy, Pandas
-   - Why these matter for AI
-
-7. **Django for AI Integration (Future plan)**
+- ✅ Python fundamentals (variables, operators, data structures)
+- ✅ Python for data science & AI
+- ✅ Working with Jupyter Notebooks
+- ✅ Django for web development
+- ✅ Real-world mini projects
 
 ---
 
-If you want, I can create the actual `README.md` file and the `.wiki` structure for you. Just give me your **GitHub repo link** and I’ll tailor the URLs and filenames accordingly.
+## 🧠 Prerequisites
 
-Would you like that?
+To follow this journey, you should:
+
+- Have basic computer knowledge
+- Install Python (recommended: version 3.10+)
+- Know how to use Jupyter Notebooks *(explained below)*
+- Optional: Git & GitHub basics
+
+---
+
+## 💻 Setup Instructions
+
+### 1. ✅ Install Anaconda (recommended)
+Anaconda includes Python, Jupyter Notebook, and many data science libraries.
+
+Download here: [https://www.anaconda.com/products/distribution](https://www.anaconda.com/products/distribution)
+
+### 2. ✅ Create Virtual Environment (Optional but best practice)
+```bash
+conda create --name pyai python=3.10
+conda activate pyai
